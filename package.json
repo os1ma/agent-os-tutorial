@@ -1,0 +1,10 @@
+{
+  "type": "module",
+  "dependencies": {
+    "@rivet-dev/agent-os-common": "^0.0.260331072558",
+    "@rivet-dev/agent-os-coreutils": "^0.0.260331072558",
+    "@rivet-dev/agent-os-pi": "^0.1.1",
+    "dotenv": "^17.4.2",
+    "rivetkit": "^2.2.1"
+  }
+}
