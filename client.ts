@@ -20,5 +20,5 @@ await agent.sendPrompt(
 )
 
 // Read the file the agent created
-const content = await agent.exec('/home/user/hello.js')
+const content = await agent.readFile('/home/user/hello.js')
 console.log(new TextDecoder().decode(content))
